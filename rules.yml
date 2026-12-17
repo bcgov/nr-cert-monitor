@@ -91,3 +91,9 @@ monitoring:
         - DerekRoberts
         - OlgaLiber2
         - arcshiftsolutions
+    - host: "forestaccess.nrs.gov.bc.ca"
+      description: "Forest Tenures Administration"
+      assignees:
+        - DerekRoberts
+        - OlgaLiber2
+        - arcshiftsolutions
