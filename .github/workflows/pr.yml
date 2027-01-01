@@ -45,6 +45,6 @@ jobs:
     timeout-minutes: 1
     permissions: {}
     steps:
-      - uses: bcgov/actions/workflow-results@92b2d30258fc67af14cdaa1b6ffddbf6dce86118 # v0.17.0
+      - uses: bcgov/actions/workflow-results@0517d370207236f6552f6967916985c9c8f3b30d # v1.1.0
         with:
           needs: ${{ toJson(needs) }}
